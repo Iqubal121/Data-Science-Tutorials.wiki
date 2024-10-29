@@ -51,7 +51,7 @@ pip install pandas
 
 > > > import pandas as pd
 
-> > > # Creating a DataFrame
+> > > #Creating a DataFrame
 > > > data = {
 > > >     'Name': ['Alice', 'Bob', 'Charlie'],
 > > >     'Age': [24, 27, 22],
@@ -59,13 +59,13 @@ pip install pandas
 > > > }
 > > > df = pd.DataFrame(data)
 
-> > > # Displaying the first few rows
+> > > #Displaying the first few rows
 > > > print(df.head())
 
-> > > # Basic statistics
+> > > #Basic statistics
 > > > print("Mean Age:", df['Age'].mean())
 
-> > > # Filtering data
+> > > #Filtering data
 > > > high_salary = df[df['Salary'] > 52000]
 
 > > > print("Data with Salary above 52000:\n", high_salary)
@@ -85,6 +85,8 @@ pip install pandas
 
 ### Further Resources
 [Pandas Official Documentation](https://pandas.pydata.org/)
+
 [Pandas GitHub Repository](https://github.com/pandas-dev/pandas)
+
 [Pandas User Guide](https://pandas.pydata.org/docs/)
 
