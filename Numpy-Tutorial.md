@@ -40,36 +40,36 @@ NumPy (Numerical Python) is a core library for scientific and numerical computin
 
 You can install NumPy via pip:
 
-pip install numpy
+> pip install numpy
 
 
 ### Here is a quick example to demonstrate NumPy's capabilities:
 
-import numpy as np
+> > > import numpy as np
 
-#Creating a 1-D array
+> > > #Creating a 1-D array
 
-array = np.array([1, 2, 3, 4, 5])
+> > > array = np.array([1, 2, 3, 4, 5])
 
-#Creating a 2-D array
+> > > #Creating a 2-D array
 
-matrix = np.array([[1, 2, 3], [4, 5, 6]])
+> > > matrix = np.array([[1, 2, 3], [4, 5, 6]])
 
-#Element-wise addition
+> > > #Element-wise addition
 
-array_sum = array + 5
+> > > array_sum = array + 5
 
-#Matrix multiplication
+> > > #Matrix multiplication
 
-matrix_product = np.dot(matrix, matrix.T)
+> > > matrix_product = np.dot(matrix, matrix.T)
 
-print("Array:", array)
+> > > print("Array:", array)
 
-print("Matrix:", matrix)
+> > > print("Matrix:", matrix)
 
-print("Array Sum:", array_sum)
+> > > print("Array Sum:", array_sum)
 
-print("Matrix Product:", matrix_product)
+> > > print("Matrix Product:", matrix_product)
 
 ### Commonly Used Functions
 **Array Creation:** np.array, np.zeros, np.ones, np.arange, np.linspace
@@ -86,9 +86,9 @@ print("Matrix Product:", matrix_product)
 
 ### Further Resources
 
-NumPy Official Documentation
+[NumPy Official Documentation](https://numpy.org/)
 
 
 [NumPy GitHub Repository](https://github.com/numpy/numpy)
 
-NumPy User Guide
+[NumPy User Guide](https://numpy.org/doc/stable/)
