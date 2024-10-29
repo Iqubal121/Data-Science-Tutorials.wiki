@@ -52,25 +52,31 @@ pip install pandas
 > > > import pandas as pd
 
 > > > #Creating a DataFrame
+
 > > > data = {
 > > >     'Name': ['Alice', 'Bob', 'Charlie'],
 > > >     'Age': [24, 27, 22],
 > > >     'Salary': [50000, 54000, 52000]
 > > > }
+
 > > > df = pd.DataFrame(data)
 
 > > > #Displaying the first few rows
+
 > > > print(df.head())
 
 > > > #Basic statistics
+
 > > > print("Mean Age:", df['Age'].mean())
 
 > > > #Filtering data
+
 > > > high_salary = df[df['Salary'] > 52000]
 
 > > > print("Data with Salary above 52000:\n", high_salary)
 
 ### Commonly Used Functions
+
 **Data Loading and Saving:** pd.read_csv, pd.to_csv, pd.read_excel, pd.to_excel
 
 **Data Selection and Indexing:** df.loc, df.iloc, df.at, df.iat
