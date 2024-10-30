@@ -28,7 +28,7 @@ The dataset includes the following columns:
 
 **Pressure (millibars):** Atmospheric pressure in millibars.
 
-**Daily Summary:** A detailed textual summary of the weather for the day.\
+**Daily Summary:** A detailed textual summary of the weather for the day.
 
 ### Tools and Libraries
 
@@ -45,8 +45,7 @@ The dataset includes the following columns:
 Clone the repository:
 
 git clone [Weather_EDA_Pandas.ipynb](https://github.com/Iqubal121/Data-Science-Tutorials/blob/main/Weather_EDA_Pandas.ipynb)
-Navigate to the project directory:
-cd <project_directory>
+
 
 ### Install the required packages
 
